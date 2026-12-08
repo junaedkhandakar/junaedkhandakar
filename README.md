@@ -2,6 +2,18 @@
 
 <h1>Hi, I'm Md. Junaed Khandakar <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35" alt=""></h1>
 
+<svg width="340" height="36" viewBox="0 0 340 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <linearGradient id="flourish" x1="0" y1="18" x2="340" y2="18" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#58C4DD" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#58C4DD"/>
+      <stop offset="1" stop-color="#58C4DD" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M10 22 C 70 40, 130 4, 170 18 C 210 32, 270 40, 330 14" stroke="url(#flourish)" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="170" cy="18" r="4" fill="#58C4DD"/>
+</svg>
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58C4DD&center=true&vCenter=true&width=520&lines=Software+Engineer;Game+Developer;LARPer;Unemployed" alt="Software Engineer, Game Developer, LARPer, Unemployed" />
 
 <br/>
@@ -15,8 +27,6 @@
 
 </div>
 
----
-
 ## About
 
 Final-year CSE student at **United International University (UIU)**
@@ -24,7 +34,7 @@ Final-year CSE student at **United International University (UIU)**
 I build full-stack web and mobile apps, ship open-source npm packages, and freelance on the side. Was a passionate Software Engineer, Game Developer, Vibe Coder. Degree so cooked I always regret choosing it.
 
 <p align="center">
-  <svg width="320" height="14" viewBox="0 0 320 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <svg width="320" height="14" viewBox="0 0 320 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <defs>
       <linearGradient id="l1" x1="0" y1="7" x2="140" y2="7" gradientUnits="userSpaceOnUse">
         <stop stop-color="#58C4DD" stop-opacity="0"/>
@@ -43,19 +53,49 @@ I build full-stack web and mobile apps, ship open-source npm packages, and freel
 
 ## Stack
 
+### Frontend & Web
+
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5 & CSS3](https://img.shields.io/badge/HTML5%20%26%20CSS3-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-795299?style=flat-square&logo=bootstrap&logoColor=white)
+
+### Mobile
+
 ![React Native](https://img.shields.io/badge/React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black)
-![NestJS](https://img.shields.io/badge/Nest.js-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+### Full-Stack
+
+![MERN Stack](https://img.shields.io/badge/MERN%20Stack-4DB33D?style=flat-square&logo=mongodb&logoColor=white)
+
+### Backend & Database
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Node.js & Express](https://img.shields.io/badge/Node.js%20%26%20Express-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/Nest.js-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Springboot](https://img.shields.io/badge/Springboot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+### Game Development
+
 ![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
+
+### Tools & DevOps
+
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git & GitHub](https://img.shields.io/badge/Git%20%26%20GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![System Design](https://img.shields.io/badge/System%20Design-7C3AED?style=flat-square&logo=mermaid&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Overleaf](https://img.shields.io/badge/Overleaf-46A247?style=flat-square&logo=overleaf&logoColor=white)
 
 <p align="center">
-  <svg width="320" height="14" viewBox="0 0 320 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <svg width="320" height="14" viewBox="0 0 320 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <defs>
       <linearGradient id="l2" x1="0" y1="7" x2="140" y2="7" gradientUnits="userSpaceOnUse">
         <stop stop-color="#58C4DD" stop-opacity="0"/>
@@ -88,11 +128,26 @@ I build full-stack web and mobile apps, ship open-source npm packages, and freel
 </p>
 
 <p align="center">
-  <img alt="GitHub trophies" src="https://github-profile-trophy.vercel.app/?username=junaedkhandakar&theme=tokyonight&column=6&margin-w=10&no-frame=true" />
+  <img alt="GitHub streak stats" src="https://streak-stats.demolab.com/?user=junaedkhandakar&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <svg width="320" height="14" viewBox="0 0 320 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <img alt="GitHub activity graph" src="https://github-activity-graph.vercel.app/graph?username=junaedkhandakar&theme=react-dark&hide_border=true&color=58C4DD" />
+</p>
+
+<p align="center">
+  <img alt="GitHub contribution chart" src="https://ghchart.rshah.org/58C4DD/junaedkhandakar" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junaedkhandakar/junaedkhandakar/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/junaedkhandakar/junaedkhandakar/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
+<p align="center">
+  <svg width="320" height="14" viewBox="0 0 320 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <defs>
       <linearGradient id="l3" x1="0" y1="7" x2="140" y2="7" gradientUnits="userSpaceOnUse">
         <stop stop-color="#58C4DD" stop-opacity="0"/>
@@ -119,6 +174,11 @@ I build full-stack web and mobile apps, ship open-source npm packages, and freel
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0ea5e9,100:58C4DD&height=100&section=footer" alt="wave divider" />
+
+<svg width="64" height="44" viewBox="0 0 64 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" opacity="0.85">
+  <path d="M6 26 C 6 14 13 6 24 4 L26 10 C 19 12 15 16 15 21 L23 21 L23 33 L6 33 Z" fill="#58C4DD"/>
+  <path d="M38 26 C 38 14 45 6 56 4 L58 10 C 51 12 47 16 47 21 L55 21 L55 33 L38 33 Z" fill="#58C4DD"/>
+</svg>
 
 **Let down, and hanging around**
 <br/>
