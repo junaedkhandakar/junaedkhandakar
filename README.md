@@ -9,6 +9,9 @@
 [![Open to work](https://img.shields.io/badge/open%20to%20work-brightgreen?style=for-the-badge)](https://www.linkedin.com/in/junaedkhandakar/)
 [![Portfolio](https://img.shields.io/badge/junaedkhandakar.com-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://junaedkhandakar.com)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:junaedkhandakar922@gmail.com)
+![Profile views](https://komarev.com/ghpvc/?username=junaedkhandakar&color=58C4DD)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58C4DD,50:0ea5e9,100:0f172a&height=100&section=header" alt="wave divider" />
 
 </div>
 
@@ -16,33 +19,27 @@
 
 ## About
 
-Final-year CSE student at **United International University (UIU)**, CGPA **3.68**, graduating 2027.
+Final-year CSE student at **United International University (UIU)**
 
 I build full-stack web and mobile apps, ship open-source npm packages, and freelance on the side. Was a passionate Software Engineer, Game Developer, Vibe Coder. Degree so cooked I always regret choosing it.
 
-Looking for a **Software Engineer** role or internship.
-
----
-
-## What I've Built
-
-| Project | What it is |
-| --- | --- |
-| **[liquidglass-rn](https://www.npmjs.com/package/liquidglass-rn)** | Apple-style Liquid Glass UI for React Native. Skia shaders, 60 FPS physics. On npm. |
-| **[NightShift](https://www.npmjs.com/package/@junaedkhandakar/nightshift)** | CLI that babysits AI coding agents overnight, each task in its own git worktree behind a test gate. On npm. |
-| **[Lumina ARC](https://github.com/junaedkhandakar/LuminaARC-smart-cnc)** | Software for a CNC pen plotter: image in, G-code out. 1st Runner-Up at UIU 2026. |
-| **Trimly** | AI fitness and calorie-tracking app made for Bangladeshi users. React Native + NestJS. |
-| **[Stranded-Skies](https://github.com/junaedkhandakar/Stranded-Skies)** | 2D platformer with multiplayer, boss fights, and procedural worlds. Unity + Spring Boot. |
-
-More on my [portfolio](https://junaedkhandakar.me) and [pinned repos](https://github.com/junaedkhandakar).
-
----
-
-## Freelance
-
-Built client websites for **AMR DTC** and **S Elias Overseas**, with custom admin panels and generators, from requirements to delivery.
-
----
+<p align="center">
+  <svg width="320" height="14" viewBox="0 0 320 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="l1" x1="0" y1="7" x2="140" y2="7" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#58C4DD" stop-opacity="0"/>
+        <stop offset="1" stop-color="#58C4DD"/>
+      </linearGradient>
+      <linearGradient id="r1" x1="180" y1="7" x2="320" y2="7" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#58C4DD"/>
+        <stop offset="1" stop-color="#58C4DD" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+    <path d="M0 7H140" stroke="url(#l1)" stroke-width="2" stroke-linecap="round"/>
+    <path d="M180 7H320" stroke="url(#r1)" stroke-width="2" stroke-linecap="round"/>
+    <path d="M160 1.5L165.5 7L160 12.5L154.5 7L160 1.5Z" fill="#58C4DD"/>
+  </svg>
+</p>
 
 ## Stack
 
@@ -57,7 +54,23 @@ Built client websites for **AMR DTC** and **S Elias Overseas**, with custom admi
 ![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
----
+<p align="center">
+  <svg width="320" height="14" viewBox="0 0 320 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="l2" x1="0" y1="7" x2="140" y2="7" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#58C4DD" stop-opacity="0"/>
+        <stop offset="1" stop-color="#58C4DD"/>
+      </linearGradient>
+      <linearGradient id="r2" x1="180" y1="7" x2="320" y2="7" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#58C4DD"/>
+        <stop offset="1" stop-color="#58C4DD" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+    <path d="M0 7H140" stroke="url(#l2)" stroke-width="2" stroke-linecap="round"/>
+    <path d="M180 7H320" stroke="url(#r2)" stroke-width="2" stroke-linecap="round"/>
+    <path d="M160 1.5L165.5 7L160 12.5L154.5 7L160 1.5Z" fill="#58C4DD"/>
+  </svg>
+</p>
 
 ## Stats
 
@@ -74,7 +87,27 @@ Built client websites for **AMR DTC** and **S Elias Overseas**, with custom admi
   </picture>
 </p>
 
----
+<p align="center">
+  <img alt="GitHub trophies" src="https://github-profile-trophy.vercel.app/?username=junaedkhandakar&theme=tokyonight&column=6&margin-w=10&no-frame=true" />
+</p>
+
+<p align="center">
+  <svg width="320" height="14" viewBox="0 0 320 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="l3" x1="0" y1="7" x2="140" y2="7" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#58C4DD" stop-opacity="0"/>
+        <stop offset="1" stop-color="#58C4DD"/>
+      </linearGradient>
+      <linearGradient id="r3" x1="180" y1="7" x2="320" y2="7" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#58C4DD"/>
+        <stop offset="1" stop-color="#58C4DD" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+    <path d="M0 7H140" stroke="url(#l3)" stroke-width="2" stroke-linecap="round"/>
+    <path d="M180 7H320" stroke="url(#r3)" stroke-width="2" stroke-linecap="round"/>
+    <path d="M160 1.5L165.5 7L160 12.5L154.5 7L160 1.5Z" fill="#58C4DD"/>
+  </svg>
+</p>
 
 ## Connect
 
@@ -83,9 +116,9 @@ Built client websites for **AMR DTC** and **S Elias Overseas**, with custom admi
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/JunaedOnTheGrave)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_ju_naed/)
 
----
-
 <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0ea5e9,100:58C4DD&height=100&section=footer" alt="wave divider" />
 
 **Let down, and hanging around**
 <br/>
