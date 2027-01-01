@@ -18,7 +18,6 @@
 
 <br/>
 
-[![Open to work](https://img.shields.io/badge/open%20to%20work-brightgreen?style=for-the-badge)](https://www.linkedin.com/in/junaedkhandakar/)
 [![Portfolio](https://img.shields.io/badge/junaedkhandakar.com-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://junaedkhandakar.com)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:junaedkhandakar922@gmail.com)
 ![Profile views](https://komarev.com/ghpvc/?username=junaedkhandakar&color=58C4DD)
@@ -69,7 +68,7 @@ I build full-stack web and mobile apps, ship open-source npm packages, and freel
 
 ### Full-Stack
 
-![MERN Stack](https://img.shields.io/badge/MERN%20Stack-4DB33D?style=flat-square&logo=mongodb&logoColor=white)
+![Full-Stack](https://img.shields.io/badge/Full--Stack-0EA5E9?style=flat-square&logo=stacks&logoColor=white)
 
 ### Backend & Database
 
@@ -115,10 +114,15 @@ I build full-stack web and mobile apps, ship open-source npm packages, and freel
 ## Stats
 
 <p align="center">
+  <img alt="GitHub followers" src="https://img.shields.io/github/followers/junaedkhandakar?style=for-the-badge&color=58C4DD&labelColor=0f172a" />
+  <img alt="GitHub stars" src="https://img.shields.io/github/stars/junaedkhandakar?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=0ea5e9&labelColor=0f172a" />
+</p>
+
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://gh-readme-stats.vercel.app/api?username=junaedkhandakar&show_icons=true&include_all_commits=true&theme=tokyonight" />
-    <source media="(prefers-color-scheme: light)" srcset="https://gh-readme-stats.vercel.app/api?username=junaedkhandakar&show_icons=true&include_all_commits=true&theme=default" />
-    <img alt="GitHub stats" src="https://gh-readme-stats.vercel.app/api?username=junaedkhandakar&show_icons=true&include_all_commits=true&theme=tokyonight" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://gh-readme-stats.vercel.app/api?username=junaedkhandakar&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://gh-readme-stats.vercel.app/api?username=junaedkhandakar&show_icons=true&include_all_commits=true&count_private=true&theme=default" />
+    <img alt="GitHub stats" src="https://gh-readme-stats.vercel.app/api?username=junaedkhandakar&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://gh-readme-stats.vercel.app/api/top-langs?username=junaedkhandakar&layout=compact&langs_count=8&theme=tokyonight" />
@@ -129,6 +133,23 @@ I build full-stack web and mobile apps, ship open-source npm packages, and freel
 
 <p align="center">
   <img alt="GitHub streak stats" src="https://streak-stats.demolab.com/?user=junaedkhandakar&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img alt="GitHub Profile Summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=junaedkhandakar&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img alt="Repos per Language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=junaedkhandakar&theme=tokyonight" />
+  <img alt="Most Commit Language" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=junaedkhandakar&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img alt="Productive Time" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=junaedkhandakar&theme=tokyonight&utcOffset=6" />
+</p>
+
+<p align="center">
+  <img alt="GitHub Trophies" src="https://github-profile-trophy.vercel.app/?username=junaedkhandakar&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" />
 </p>
 
 <p align="center">
