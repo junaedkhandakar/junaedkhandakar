@@ -124,14 +124,6 @@ I build full-stack web and mobile apps, ship open-source npm packages, and freel
 </p>
 
 <p align="center">
-  <img alt="GitHub Profile Summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=junaedkhandakar&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img alt="Productive Time" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=junaedkhandakar&theme=tokyonight&utcOffset=6" />
-</p>
-
-<p align="center">
   <img alt="GitHub activity graph" src="https://github-activity-graph.vercel.app/graph?username=junaedkhandakar&theme=react-dark&hide_border=true&color=58C4DD" />
 </p>
 
