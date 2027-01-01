@@ -66,10 +66,6 @@ I build full-stack web and mobile apps, ship open-source npm packages, and freel
 
 ![React Native](https://img.shields.io/badge/React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black)
 
-### Full-Stack
-
-![Full-Stack](https://img.shields.io/badge/Full--Stack-0EA5E9?style=flat-square&logo=stacks&logoColor=white)
-
 ### Backend & Database
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -120,19 +116,11 @@ I build full-stack web and mobile apps, ship open-source npm packages, and freel
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://gh-readme-stats.vercel.app/api?username=junaedkhandakar&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight" />
-    <source media="(prefers-color-scheme: light)" srcset="https://gh-readme-stats.vercel.app/api?username=junaedkhandakar&show_icons=true&include_all_commits=true&count_private=true&theme=default" />
-    <img alt="GitHub stats" src="https://gh-readme-stats.vercel.app/api?username=junaedkhandakar&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://gh-readme-stats.vercel.app/api?username=junaedkhandakar&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://gh-readme-stats.vercel.app/api?username=junaedkhandakar&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=default" />
+    <img alt="GitHub stats" src="https://gh-readme-stats.vercel.app/api?username=junaedkhandakar&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight" height="175" />
   </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://gh-readme-stats.vercel.app/api/top-langs?username=junaedkhandakar&layout=compact&langs_count=8&theme=tokyonight" />
-    <source media="(prefers-color-scheme: light)" srcset="https://gh-readme-stats.vercel.app/api/top-langs?username=junaedkhandakar&layout=compact&langs_count=8&theme=default" />
-    <img alt="Top languages" src="https://gh-readme-stats.vercel.app/api/top-langs?username=junaedkhandakar&layout=compact&langs_count=8&theme=tokyonight" />
-  </picture>
-</p>
-
-<p align="center">
-  <img alt="GitHub streak stats" src="https://streak-stats.demolab.com/?user=junaedkhandakar&theme=tokyonight&hide_border=true" />
+  <img alt="GitHub streak stats" src="https://streak-stats.demolab.com/?user=junaedkhandakar&theme=tokyonight&hide_border=true" height="175" />
 </p>
 
 <p align="center">
@@ -140,16 +128,7 @@ I build full-stack web and mobile apps, ship open-source npm packages, and freel
 </p>
 
 <p align="center">
-  <img alt="Repos per Language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=junaedkhandakar&theme=tokyonight" />
-  <img alt="Most Commit Language" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=junaedkhandakar&theme=tokyonight" />
-</p>
-
-<p align="center">
   <img alt="Productive Time" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=junaedkhandakar&theme=tokyonight&utcOffset=6" />
-</p>
-
-<p align="center">
-  <img alt="GitHub Trophies" src="https://github-profile-trophy.vercel.app/?username=junaedkhandakar&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" />
 </p>
 
 <p align="center">
